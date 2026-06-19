@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #F7F8FA;
+  color: #0B2545;
+}
+
+@layer utilities {
+  .pipe-line {
+    background-image: repeating-linear-gradient(
+      to bottom,
+      #F4A300 0px,
+      #F4A300 8px,
+      transparent 8px,
+      transparent 16px
+    );
+  }
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+::selection {
+  background-color: #F4A300;
+  color: #0B2545;
+}
+
+:focus-visible {
+  outline: 2px solid #F4A300;
+  outline-offset: 2px;
+}
